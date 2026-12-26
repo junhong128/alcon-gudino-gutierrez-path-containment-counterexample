@@ -1,0 +1,93 @@
+vertex/edge counts: {'H': (10, 27), 'G11': (11, 29), 'G12': (11, 30), 'G13': (11, 31), 'G22': (11, 31), 'G23': (11, 32), 'G33': (11, 33)}
+Fig.8 graphs      : {'S4': (7, 12), 'S': (8, 19), 'R': (10, 27), 'T': (11, 33), 'U': (11, 31), 'V': (11, 32), 'Vd': (11, 32)}
+PASS G_R (Fig. 8) is isomorphic to the H
+PASS G_T is isomorphic to G33
+PASS G_U is isomorphic to G22
+PASS G_V is isomorphic to G23 (and V^d has the same comparability graph)
+PASS the seven graphs are pairwise non-isomorphic
+PASS G11, G12, G13 are not isomorphic to any of G_R, G_T, G_U, G_V
+PASS control: G_S4 is CPT (verified model found)
+PASS control: G_S is CPT (verified model found)
+PASS control: G_S4 has 2 transitive orientations (paper: two), none 2-dimensional (S4 non CI)
+PASS control: G_S has 4 transitive orientations; some fail Lemma 4 (S) and some pass (S^d)
+== H rows: ['r30', 'r21', 'r12', 'r03']
+PASS H is a split graph
+PASS H is a comparability graph (2 transitive orientations)
+   orientation: top clique vertex R1; vertices with non-2-dimensional down-set: ['R1']
+   orientation: top clique vertex L1; vertices with non-2-dimensional down-set: ['L1']
+PASS H: EVERY transitive orientation violates Lemma 4  => not CPT
+PASS H: in every orientation the down-set of the top clique vertex contains an induced G_S4
+PASS H: direct search also finds no model of the built shape
+PASS H: all 10 one-vertex deletions are CPT (explicit models verified)
+== G11 rows: ['X', 'P', 'Q', 'R', 'Y']
+PASS G11 is a split graph
+PASS G11 is a comparability graph (4 transitive orientations)
+   orientation: top clique vertex R1; vertices with non-2-dimensional down-set: ['R1']
+   orientation: top clique vertex R1; vertices with non-2-dimensional down-set: ['R1']
+   orientation: top clique vertex L1; vertices with non-2-dimensional down-set: ['L1']
+   orientation: top clique vertex L1; vertices with non-2-dimensional down-set: ['L1']
+PASS G11: EVERY transitive orientation violates Lemma 4  => not CPT
+PASS G11: in every orientation the down-set of the top clique vertex contains an induced G_S4
+PASS G11: direct search also finds no model of the built shape
+PASS G11: all 11 one-vertex deletions are CPT (explicit models verified)
+== G12 rows: ['X', 'P', 'Q', 'R', 'Y']
+PASS G12 is a split graph
+PASS G12 is a comparability graph (2 transitive orientations)
+   orientation: top clique vertex R1; vertices with non-2-dimensional down-set: ['R1']
+   orientation: top clique vertex L1; vertices with non-2-dimensional down-set: ['L1']
+PASS G12: EVERY transitive orientation violates Lemma 4  => not CPT
+PASS G12: in every orientation the down-set of the top clique vertex contains an induced G_S4
+PASS G12: direct search also finds no model of the built shape
+PASS G12: all 11 one-vertex deletions are CPT (explicit models verified)
+== G13 rows: ['X', 'P', 'Q', 'R', 'Y']
+PASS G13 is a split graph
+PASS G13 is a comparability graph (2 transitive orientations)
+   orientation: top clique vertex R1; vertices with non-2-dimensional down-set: ['R1']
+   orientation: top clique vertex L1; vertices with non-2-dimensional down-set: ['L1']
+PASS G13: EVERY transitive orientation violates Lemma 4  => not CPT
+PASS G13: in every orientation the down-set of the top clique vertex contains an induced G_S4
+PASS G13: direct search also finds no model of the built shape
+PASS G13: all 11 one-vertex deletions are CPT (explicit models verified)
+== G22 rows: ['X', 'P', 'Q', 'R', 'Y']
+PASS G22 is a split graph
+PASS G22 is a comparability graph (2 transitive orientations)
+   orientation: top clique vertex R1; vertices with non-2-dimensional down-set: ['R1']
+   orientation: top clique vertex L1; vertices with non-2-dimensional down-set: ['L1']
+PASS G22: EVERY transitive orientation violates Lemma 4  => not CPT
+PASS G22: in every orientation the down-set of the top clique vertex contains an induced G_S4
+PASS G22: direct search also finds no model of the built shape
+PASS G22: all 11 one-vertex deletions are CPT (explicit models verified)
+== G23 rows: ['X', 'P', 'Q', 'R', 'Y']
+PASS G23 is a split graph
+PASS G23 is a comparability graph (2 transitive orientations)
+   orientation: top clique vertex R1; vertices with non-2-dimensional down-set: ['R1']
+   orientation: top clique vertex L1; vertices with non-2-dimensional down-set: ['L1']
+PASS G23: EVERY transitive orientation violates Lemma 4  => not CPT
+PASS G23: in every orientation the down-set of the top clique vertex contains an induced G_S4
+PASS G23: direct search also finds no model of the built shape
+PASS G23: all 11 one-vertex deletions are CPT (explicit models verified)
+== G33 rows: ['X', 'P', 'Q', 'R', 'Y']
+PASS G33 is a split graph
+PASS G33 is a comparability graph (2 transitive orientations)
+   orientation: top clique vertex R1; vertices with non-2-dimensional down-set: ['R1']
+   orientation: top clique vertex L1; vertices with non-2-dimensional down-set: ['L1']
+PASS G33: EVERY transitive orientation violates Lemma 4  => not CPT
+PASS G33: in every orientation the down-set of the top clique vertex contains an induced G_S4
+PASS G33: direct search also finds no model of the built shape
+PASS G33: all 11 one-vertex deletions are CPT (explicit models verified)
+PASS G11 has no induced G_R, G_T, G_U, G_V: {'R': False, 'T': False, 'U': False, 'V': False}
+PASS G12 has no induced G_R, G_T, G_U, G_V: {'R': False, 'T': False, 'U': False, 'V': False}
+PASS G13 has no induced G_R, G_T, G_U, G_V: {'R': False, 'T': False, 'U': False, 'V': False}
+PASS containment routine: G_S contains G_S4, G_T contains G_S, G_R contains G_S4
+example model for G11 - Q: host tree edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (10, 11), (11, 12), (12, 13), (13, 14), (14, 15), (15, 16), (16, 17), (17, 18), (11, 19)]
+   L1  -> [8, 9, 10, 11]
+   L2  -> [7, 8, 9, 10, 11, 12, 13]
+   L3  -> [6, 7, 8, 9, 10, 11, 12, 13, 14]
+   R1  -> [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+   R2  -> [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+   R3  -> [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+   X   -> [8, 9, 10, 11, 19]
+   P   -> [4, 5, 6, 7, 8, 9, 10, 11, 12]
+   R   -> [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+   Y   -> [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+ALL PASS
