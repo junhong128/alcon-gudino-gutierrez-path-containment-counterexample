@@ -1,5 +1,4 @@
-"""graph definitions shared by the check scripts (Fig. 7 posets of the
-DAM paper as I read them from the Hasse diagrams, and the seven graphs)."""
+"""Row graphs and a transcription of the Figure 7 Hasse diagrams."""
 import sys
 sys.path.insert(0, __file__.rsplit('/', 1)[0])
 from cpt_lib import rows_graph, poset_graph

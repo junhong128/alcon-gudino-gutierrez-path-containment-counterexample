@@ -1,4 +1,4 @@
-"""Independent review code for the path-containment tests (Alcon-Gudino-Gutierrez Conjecture 24).
+"""Exhaustive path-containment tests for Conjecture 24 of Alcón, Gudiño and Gutierrez.
 
 A graph G is CPT when its vertices can be mapped to paths W_v of a tree
 (paths = vertex sets, one-vertex paths allowed, as in Fig. 3 of the paper) so
